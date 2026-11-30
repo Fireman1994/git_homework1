@@ -1,1 +1,2 @@
 Текст2 из newbranch
+Текст2 из master
